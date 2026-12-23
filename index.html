@@ -2,7 +2,11 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
 
   <title>Alicia Medeiros</title>
 
@@ -12,6 +16,7 @@
   >
 
   <style>
+
     * {
       margin: 0;
       padding: 0;
@@ -118,79 +123,108 @@
         subir linear infinite;
     }
 
+
     .particle:nth-child(1) {
       width: 24px;
       height: 24px;
+
       left: 8%;
+
       animation-duration: 13s;
       animation-delay: -2s;
     }
 
+
     .particle:nth-child(2) {
       width: 50px;
       height: 50px;
+
       left: 17%;
+
       animation-duration: 18s;
       animation-delay: -8s;
     }
 
+
     .particle:nth-child(3) {
       width: 18px;
       height: 18px;
+
       left: 29%;
+
       animation-duration: 11s;
       animation-delay: -5s;
     }
 
+
     .particle:nth-child(4) {
       width: 68px;
       height: 68px;
+
       left: 40%;
+
       animation-duration: 21s;
       animation-delay: -11s;
     }
 
+
     .particle:nth-child(5) {
       width: 30px;
       height: 30px;
+
       left: 53%;
+
       animation-duration: 14s;
       animation-delay: -4s;
     }
 
+
     .particle:nth-child(6) {
       width: 20px;
       height: 20px;
+
       left: 64%;
+
       animation-duration: 12s;
       animation-delay: -7s;
     }
 
+
     .particle:nth-child(7) {
       width: 58px;
       height: 58px;
+
       left: 74%;
+
       animation-duration: 20s;
       animation-delay: -10s;
     }
 
+
     .particle:nth-child(8) {
       width: 28px;
       height: 28px;
+
       left: 85%;
+
       animation-duration: 15s;
       animation-delay: -6s;
     }
 
+
     .particle:nth-child(9) {
       width: 42px;
       height: 42px;
+
       left: 94%;
+
       animation-duration: 18s;
       animation-delay: -9s;
     }
 
+
     @keyframes subir {
+
       0% {
         transform:
           translateY(0)
@@ -220,6 +254,7 @@
 
         opacity: 0;
       }
+
     }
 
 
@@ -229,6 +264,7 @@
 
     .container {
       width: 100%;
+
       max-width: 430px;
 
       text-align: center;
@@ -241,16 +277,23 @@
         entrada 0.8s ease;
     }
 
+
     @keyframes entrada {
+
       from {
         opacity: 0;
-        transform: translateY(18px);
+
+        transform:
+          translateY(18px);
       }
 
       to {
         opacity: 1;
-        transform: translateY(0);
+
+        transform:
+          translateY(0);
       }
+
     }
 
 
@@ -259,6 +302,7 @@
     ========================== */
 
     .profile-wrapper {
+
       width: 132px;
       height: 132px;
 
@@ -280,11 +324,14 @@
       box-shadow:
         0 10px 35px
         rgba(0,0,0,0.28),
+
         0 0 30px
         rgba(255,110,165,0.22);
     }
 
+
     .profile {
+
       width: 100%;
       height: 100%;
 
@@ -304,14 +351,18 @@
     ========================== */
 
     h1 {
+
       font-size: 28px;
 
-      letter-spacing: -0.6px;
+      letter-spacing:
+        -0.6px;
 
       margin-bottom: 6px;
     }
 
+
     .username {
+
       font-size: 15px;
 
       color:
@@ -320,7 +371,9 @@
       margin-bottom: 10px;
     }
 
+
     .bio {
+
       font-size: 14px;
 
       color:
@@ -335,6 +388,7 @@
     ========================== */
 
     .links {
+
       display: flex;
 
       flex-direction: column;
@@ -342,7 +396,9 @@
       gap: 15px;
     }
 
+
     .link {
+
       width: 100%;
 
       display: flex;
@@ -367,16 +423,21 @@
         filter 0.22s ease;
     }
 
+
     .link:active {
-      transform: scale(0.98);
+
+      transform:
+        scale(0.98);
     }
 
 
     /* =========================
        CONTEÚDO EXCLUSIVO
+       AGORA ABRE O WHATSAPP
     ========================== */
 
     .exclusive-button {
+
       min-height: 82px;
 
       background:
@@ -394,6 +455,7 @@
       box-shadow:
         0 14px 38px
         rgba(255,47,120,0.36),
+
         0 0 32px
         rgba(255,77,154,0.18);
 
@@ -402,7 +464,9 @@
         ease-in-out infinite;
     }
 
+
     .exclusive-button:hover {
+
       transform:
         translateY(-4px)
         scale(1.025);
@@ -410,11 +474,14 @@
       box-shadow:
         0 18px 48px
         rgba(255,47,120,0.52),
+
         0 0 36px
         rgba(255,77,154,0.26);
     }
 
+
     .exclusive-button::before {
+
       content: "";
 
       position: absolute;
@@ -437,7 +504,9 @@
         ease-in-out infinite;
     }
 
+
     @keyframes brilho {
+
       0% {
         left: -120px;
       }
@@ -446,20 +515,28 @@
       100% {
         left: 520px;
       }
+
     }
 
+
     @keyframes destaque {
+
       0%,
       100% {
-        transform: scale(1);
+        transform:
+          scale(1);
       }
 
       50% {
-        transform: scale(1.018);
+        transform:
+          scale(1.018);
       }
+
     }
 
+
     .exclusive-content {
+
       display: flex;
 
       flex-direction: column;
@@ -473,20 +550,26 @@
       z-index: 2;
     }
 
+
     .exclusive-title {
+
       font-size: 17px;
 
       font-weight: 800;
 
-      letter-spacing: 0.3px;
+      letter-spacing:
+        0.3px;
     }
 
+
     .exclusive-subtitle {
+
       font-size: 12px;
 
       font-weight: 500;
 
-      opacity: 0.82;
+      opacity:
+        0.82;
     }
 
 
@@ -495,6 +578,7 @@
     ========================== */
 
     .x-button {
+
       min-height: 62px;
 
       background:
@@ -515,7 +599,9 @@
       font-weight: 700;
     }
 
+
     .x-button:hover {
+
       transform:
         translateY(-3px)
         scale(1.01);
@@ -526,54 +612,16 @@
 
 
     /* =========================
-       WHATSAPP
-    ========================== */
-
-    .whatsapp-button {
-      min-height: 62px;
-
-      background:
-        linear-gradient(
-          135deg,
-          #25D366,
-          #128C7E
-        );
-
-      border:
-        1px solid
-        rgba(255,255,255,0.16);
-
-      box-shadow:
-        0 10px 28px
-        rgba(37,211,102,0.24);
-
-      gap: 11px;
-
-      font-size: 15px;
-
-      font-weight: 700;
-    }
-
-    .whatsapp-button:hover {
-      transform:
-        translateY(-3px)
-        scale(1.01);
-
-      box-shadow:
-        0 14px 35px
-        rgba(37,211,102,0.34);
-    }
-
-
-    /* =========================
        ÍCONES
     ========================== */
 
     .icon {
+
       width: 22px;
       height: 22px;
 
-      fill: currentColor;
+      fill:
+        currentColor;
 
       flex-shrink: 0;
     }
@@ -584,6 +632,7 @@
     ========================== */
 
     footer {
+
       margin-top: 36px;
 
       font-size: 11px;
@@ -598,6 +647,7 @@
     ========================== */
 
     @media (max-width: 500px) {
+
       body {
         padding:
           38px 18px
@@ -605,7 +655,8 @@
       }
 
       .container {
-        max-width: 390px;
+        max-width:
+          390px;
       }
 
       .profile-wrapper {
@@ -614,21 +665,25 @@
       }
 
       h1 {
-        font-size: 26px;
+        font-size:
+          26px;
       }
 
       .exclusive-button {
-        min-height: 80px;
+        min-height:
+          80px;
       }
 
       .exclusive-title {
-        font-size: 16px;
+        font-size:
+          16px;
       }
 
-      .x-button,
-      .whatsapp-button {
-        min-height: 60px;
+      .x-button {
+        min-height:
+          60px;
       }
+
     }
 
 
@@ -640,16 +695,20 @@
       prefers-reduced-motion:
       reduce
     ) {
+
       .particle,
       .container,
       .exclusive-button,
       .exclusive-button::before {
-        animation: none;
+        animation:
+          none;
       }
 
       .link {
-        transition: none;
+        transition:
+          none;
       }
+
     }
 
   </style>
@@ -659,9 +718,10 @@
 <body>
 
 
-  <!-- PARTÍCULAS -->
+  <!-- BOLINHAS -->
 
   <div class="particles">
+
     <span class="particle"></span>
     <span class="particle"></span>
     <span class="particle"></span>
@@ -671,6 +731,7 @@
     <span class="particle"></span>
     <span class="particle"></span>
     <span class="particle"></span>
+
   </div>
 
 
@@ -696,9 +757,11 @@
       Alicia Medeiros
     </h1>
 
+
     <div class="username">
       @aliciamedeiro
     </div>
+
 
     <p class="bio">
       meus links oficiais ♡
@@ -710,11 +773,14 @@
     <div class="links">
 
 
-      <!-- CONTEÚDO EXCLUSIVO -->
+      <!--
+        CONTEÚDO EXCLUSIVO
+        AGORA ABRE O WHATSAPP
+      -->
 
       <a
         class="link exclusive-button"
-        href="https://t.me/aliciaamedeiros_bot"
+        href="https://wa.me/5511964543032"
         target="_blank"
         rel="noopener noreferrer"
       >
@@ -748,6 +814,7 @@
           viewBox="0 0 24 24"
           aria-hidden="true"
         >
+
           <path
             d="M18.244 2.25h3.308l-7.227
             8.26 8.502 11.24H16.17l-5.214-6.817
@@ -755,46 +822,10 @@
             2.25H8.08l4.713 6.231zm-1.161
             17.52h1.833L7.084 4.126H5.117z"
           />
+
         </svg>
 
         Me acompanhe no X
-
-      </a>
-
-
-      <!-- WHATSAPP -->
-
-      <a
-        class="link whatsapp-button"
-        href="https://wa.me/5511964543032"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-
-        <svg
-          class="icon"
-          viewBox="0 0 24 24"
-          aria-hidden="true"
-        >
-          <path
-            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967
-            -.273-.099-.471-.148-.67.15-.197.297-.767.966-.94
-            1.164-.173.198-.347.223-.644.075-.297-.149-1.255
-            -.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059
-            -.173-.297-.018-.458.13-.606.134-.133.298-.347
-            .446-.52.149-.174.198-.298.298-.497.099-.198.05
-            -.371-.025-.52-.075-.149-.669-1.612-.916-2.207
-            -.242-.579-.487-.5-.669-.51-.173-.008-.371-.01
-            -.57-.01-.198 0-.52.074-.792.372-.272.297-1.04
-            1.016-1.04 2.479s1.065 2.875 1.213 3.074c.149.198
-            2.095 3.2 5.076 4.487.709.306 1.262.489 1.694
-            .625.712.227 1.36.195 1.871.118.57-.085 1.758
-            -.719 2.006-1.413.248-.694.248-1.289.173-1.413
-            -.074-.124-.272-.198-.57-.347z"
-          />
-        </svg>
-
-        Falar comigo no WhatsApp
 
       </a>
 
